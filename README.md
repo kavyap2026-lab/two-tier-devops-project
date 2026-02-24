@@ -44,3 +44,7 @@ docker run -d -p 80:80 frontend
 
 ## 👩‍💻 Author
 Kavya P
+=======
+# two-tier-devops-project
+End-to-End Two Tier Web Application with Docker, MySQL, Jenkins CI/CD &amp; AWS ECS
+>>>>>>> f7759a1d625351ff5265a4b3116226bf5db28eb9
